@@ -11,29 +11,7 @@ namespace Fun_with_2D_Arrays
             Console.WriteLine("how many colums should be created?");
             int colums = Convert.ToInt32(Console.ReadLine());
             int[,] Array2D = new int[rows, colums];
-            Boolean userWantToProceed = true;
-            while(userWantToProceed == true)
-            {
-                Console.WriteLine("select the row you want to edit");
-                int chosenRow = Convert.ToInt32(Console.ReadLine());
-                Console.WriteLine("select the column you want to edit");
-                int chosenColum = Convert.ToInt32(Console.ReadLine());
-                Console.WriteLine($"selected entry in array is {chosenRow},{chosenColum}\n what value do you want to add in this entry?");
-                int chosenValue = Convert.ToInt32(Console.ReadLine());
-                Array2D[chosenRow, chosenColum] = chosenValue;
 
-                Console.WriteLine("do you want to add more values? (yes or no");
-                string userWantToProceedReply = Console.ReadLine();
-                if (userWantToProceedReply == "yes")
-                {
-                    userWantToProceed = true;
-                }
-                if (userWantToProceedReply == "no")
-                {
-                    userWantToProceed = false;
-                }
-
-            }
         }
     }
 }
