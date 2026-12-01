@@ -12,6 +12,8 @@ namespace Fun_with_2D_Arrays
             int colums = Convert.ToInt32(Console.ReadLine());
             int[,] Array2D = new int[rows, colums];
             Boolean userWantToProceed = true;
+            const int ROW_INDEX_ZERO = 0;
+            const int COLUMN_INDEX_ZERO = 0;
             while (userWantToProceed == true)
             {
                 Console.WriteLine("select the row you want to edit");
@@ -22,7 +24,7 @@ namespace Fun_with_2D_Arrays
                 int chosenValue = Convert.ToInt32(Console.ReadLine());
                 Array2D[chosenRow, chosenColum] = chosenValue;
 
-                Console.WriteLine("do you want to add more values? (yes or no");
+                Console.WriteLine("do you want to add more values? (yes or no)");
                 string userWantToProceedReply = Console.ReadLine();
                 if (userWantToProceedReply == "yes")
                 {
@@ -33,6 +35,19 @@ namespace Fun_with_2D_Arrays
                     userWantToProceed = false;
                 }
 
+            }
+            int rowIndex = ROW_INDEX_ZERO;
+            int columnIndex = COLUMN_INDEX_ZERO;
+            while (rowIndex <= rows -1)
+            {
+                Console.Write($"{Array2D[rowIndex, columnIndex]}\t");
+                columnIndex++;
+                if (columnIndex == colums)
+                {
+                    rowIndex += 1;
+                    columnIndex = COLUMN_INDEX_ZERO;
+                    Console.WriteLine();
+                }
             }
         }
     }
