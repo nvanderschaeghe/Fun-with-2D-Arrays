@@ -38,13 +38,14 @@ namespace Fun_with_2D_Arrays
             }
             int rowIndex = ROW_INDEX_ZERO;
             int columnIndex = COLUMN_INDEX_ZERO;
-            while (rowIndex <= rows -1)
+            const int ROWS_OFFSET = 1;
+            while (rowIndex <= rows - ROWS_OFFSET)
             {
                 Console.Write($"{Array2D[rowIndex, columnIndex]}\t");
                 columnIndex++;
                 if (columnIndex == colums)
                 {
-                    rowIndex += 1;
+                    rowIndex++;
                     columnIndex = COLUMN_INDEX_ZERO;
                     Console.WriteLine();
                 }
