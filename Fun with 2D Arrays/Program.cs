@@ -7,19 +7,19 @@ namespace Fun_with_2D_Arrays
     {
         static void Main(string[] args)
         {
+            const int ROW_INDEX_ZERO = 0;
+            const int COLUMN_INDEX_ZERO = 0;
+            const int ROWS_OFFSET = 1;
             Console.WriteLine("how many rows should be created?");
             int rows = Convert.ToInt32(Console.ReadLine());
             Console.WriteLine("how many colums should be created?");
             int colums = Convert.ToInt32(Console.ReadLine());
             Boolean userWantToProceed = true;
-            const int ROW_INDEX_ZERO = 0;
-            const int COLUMN_INDEX_ZERO = 0;
             int rowIndex = ROW_INDEX_ZERO;
             int columnIndex = COLUMN_INDEX_ZERO;
-            const int ROWS_OFFSET = 1;
             int[,] array2DMode1 = new int[rows, colums];
             string[,] array2DMode2 = new string[rows, colums];
-            Console.WriteLine("Please select the mode you want to use\n 1 = user can choose a the values \n 2 = Xs and Os");
+            Console.WriteLine("Please select the mode you want to use\n 1 = user can choose the values in array \n 2 = Xs and Os");
             int selectedMode = Convert.ToInt32(Console.ReadLine());
             if (selectedMode == 1)
             {
@@ -56,11 +56,11 @@ namespace Fun_with_2D_Arrays
                     string characterToFillInArray = "";
                     if ((rowIndex + columnIndex) % 2 == 0)
                     {
-                        characterToFillInArray = "x ";
+                        characterToFillInArray = "X ";
                     }
                     else
                     {
-                        characterToFillInArray = "o ";
+                        characterToFillInArray = "O ";
                     }
                     array2DMode2[rowIndex, columnIndex] = characterToFillInArray;
                     columnIndex++;
