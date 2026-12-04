@@ -12,6 +12,7 @@ namespace Fun_with_2D_Arrays
             const int ROWS_OFFSET = 1;
             const int MODE_WITH_USER_INPUT = 1;
             const int MODE_X_AND_O = 2;
+            const int REMAINDER_IS_ZERO = 0;
             Console.WriteLine("how many rows should be created?");
             int rows = Convert.ToInt32(Console.ReadLine());
             Console.WriteLine("how many colums should be created?");
@@ -56,7 +57,7 @@ namespace Fun_with_2D_Arrays
                 while (rowIndex <= rows - ROWS_OFFSET)
                 {
                     string characterToFillInArray = "";
-                    if ((rowIndex + columnIndex) % 2 == 0)
+                    if ((rowIndex + columnIndex) % 2 == REMAINDER_IS_ZERO)
                     {
                         characterToFillInArray = "X ";
                     }
